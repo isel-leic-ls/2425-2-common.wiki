@@ -4,7 +4,7 @@
 ## Goals ##
 
 
-The Software Laboratory project consists of the analysis, design and implementation of an information system to manage padel courts
+The Software Laboratory project consists of the analysis, design and implementation of an information system to manage padel courts. 
 Its development is divided into 4 phases, with incremental requirements published before the beginning of each phase.
 
 
