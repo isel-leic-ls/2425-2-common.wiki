@@ -32,7 +32,7 @@ Development of the backend service. The service must expose an HTTP API to front
 #### User Management
 
 
-* Create a new player, given the following parameters:
+* Create a new user, given the following parameters:
   * `name` - the user's name
   * `email` - the user's unique email.
 
