@@ -55,7 +55,7 @@ Development of the backend service. The service must expose an HTTP API to front
 
 #### Court Management
 
-* Creates a new Court, given the following parameters
+* Creates a new court, given the following parameters
   * `name`- court name
   * `cid` - club identifier
 
