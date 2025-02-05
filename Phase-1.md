@@ -79,6 +79,7 @@ Development of the backend service. The service must expose an HTTP API to front
   * `cid` - club identifier
   * `crid` - court identifier 
   * `date` - date
+  * `uid` - user identifier
 
 * Get a list with the avaliable hours to rent a court of a club, given the following parameters
   * `cid` - club identifier
