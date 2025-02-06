@@ -11,11 +11,11 @@ Its development is divided into 4 phases, with incremental requirements publishe
 ## Domain
 
 
-* A _user_ is characterized by a unique number, a name and a unique email.
+* A _user_ is characterized by a unique number (uid), a name and a unique email.
 
-* A _club_ is characterized by a unique number, a unique name and is associated to a user (owner).
+* A _club_ is characterized by a unique number (cid), a unique name and is associated to a user (owner).
 
-* A _court_ is characterized by a unique number, a name and is associated to a _club_.
+* A _court_ is characterized by a unique number (crid), a name and is associated to a _club_.
 
 * A _rental_ is characterized by a unique number, a date, a duration in hours and is associate to a user and a court
 
@@ -36,7 +36,7 @@ Development of the backend service. The service must expose an HTTP API to front
   * `name` - the user's name
   * `email` - the user's unique email.
 
-  Returns the user's token and the user’s identifier.
+  Returns the user's token and the user’s identifier (uid).
 
 * Get the details of a user.
 
@@ -47,7 +47,7 @@ Development of the backend service. The service must expose an HTTP API to front
   * `name` - the club name
   * `uid` - owner identifier
   
-  Returns the club identifier.
+  Returns the club identifier (cid).
 
 * Get the details of the club.
 
@@ -56,11 +56,11 @@ Development of the backend service. The service must expose an HTTP API to front
 
 #### Court Management
 
-* Creates a new court, given the following parameters
+* Creates a new court, given the following parameters:
   * `name`- court name
   * `cid` - club identifier
 
-  Returns the court identifier.
+  Returns the court identifier (crid).
 
 * Get the detailed information of a court.
 
@@ -68,22 +68,24 @@ Development of the backend service. The service must expose an HTTP API to front
 
 #### Rental Management
 
-* Create a rental, given the following parameters
+* Create a rental, given the following parameters:
   * `cid` - club identifier
   * `crid` - court identifier
   * `date` - rental date with initial hour
   * `duration` - duration in hours
 
+  Returns the rental identifier (rid).
+
 * Get the detailed information of a rental.
 
-* Get a list with the rentals, given the following parameters
+* Get a list with the rentals, given the following parameters:
   * `cid` - club identifier
   * `crid` - court identifier 
   * `date` - date
 
 * Get a list with the rentals of a user
 
-* Get a list with the avaliable hours to rent a court of a club, given the following parameters
+* Get a list with the avaliable hours to rent a court of a club, given the following parameters:
   * `cid` - club identifier
   * `crid` - court identifier
   * `date` - date  
