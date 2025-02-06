@@ -17,7 +17,7 @@ Its development is divided into 4 phases, with incremental requirements publishe
 
 * A _court_ is characterized by a unique number (crid), a name and is associated to a _club_.
 
-* A _rental_ is characterized by a unique number, a date, a duration in hours and is associate to a user and a court
+* A _rental_ is characterized by a unique number (rid), a date, a duration in hours and is associate to a user and a court
 
 **NOTE**: All courts are avaliable 24 hours
 
