@@ -13,7 +13,7 @@ Its development is divided into 4 phases, with incremental requirements publishe
 
 * A _user_ is characterized by a unique number, a name and a unique email.
 
-* A _club_ is characterized by a unique number, a unique name and is associated with a user (owner).
+* A _club_ is characterized by a unique number, a unique name and is associated to a user (owner).
 
 * A _court_ is characterized by a unique number, a name and is associated to a _club_.
 
