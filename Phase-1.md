@@ -97,6 +97,7 @@ All Web API `GET` operations that return a sequence should support paging, i.e.,
 
 * `limit` - length of the subsequence to return.
 * `skip` - start position of the subsequence to return.
+
 For example, the request `GET /rentals?skip=6&limit=3` returns the rentals subsequence starting at the seventh rental and ending on the ninth rental.
 
 **NOTE**: For all operations that require authentication, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string (you can use UUID class from `java.util` package for ID generation). Students should determine which functionalities require authentication and authorization. For example, only authenticated users can create resources, and only the club owner can add courts.
