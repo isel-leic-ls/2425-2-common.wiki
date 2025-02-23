@@ -5,7 +5,7 @@
 * [JDK 21](http://java.sun.com/javase/downloads/)
 * [IntelliJ IDEA Community Edition](http://www.jetbrains.com/idea/download/)
 * [Git](https://git-scm.com/)
-  * GUI for Windows - [GitExtensions](https://code.google.com/p/gitextensions/)
+  * GUI for Windows - [GitExtensions](https://gitextensions.github.io/)
     * Install version  "...SetupComplete..."
     * The tool also installs Git and KDiff3
 
