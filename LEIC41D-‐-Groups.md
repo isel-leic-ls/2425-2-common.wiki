@@ -10,7 +10,7 @@ Example:
 * g06 - Monster147, Yato2206, AJesus1227
 * g07 - SkeletonLordZ, N9xyy, elfranciscoprieto
 * g08 - DPBarreiros, OtterTho
-* g09 - 
+* g09 - PedroQuintelaRaposo, AnaAlves03
 * g10 - martingrosek, poetovio
 * g11 - 
 * g12 - 
