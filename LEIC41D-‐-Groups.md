@@ -7,7 +7,7 @@ Example:
 * g03 - 
 * g04 - 
 * g05 - 
-* g06 - 
+* g06 - Monster147, Yato2206, AJesus1227
 * g07 - SkeletonLordZ, N9xxy,
 * g08 - 
 * g09 - 
