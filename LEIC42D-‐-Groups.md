@@ -6,7 +6,7 @@ Example:
 * g02 - 
 * g03 - 
 * g04 - 
-* g05 - Tomass-Santoss, Diogo-C4sta,
+* g05 - Tomass-Santoss, Diogo-C4sta, vascogarcia2611
 * g06 - 
 * g07 - Pedro47264, GuilhermeEstevesuni
 * g08 - 
