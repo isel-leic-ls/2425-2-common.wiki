@@ -12,6 +12,6 @@ Example:
 * g08 - DPBarreiros, OtterTho
 * g09 - PedroQuintelaRaposo, AnaAlves03
 * g10 - martingrosek, poetovio
-* g11 - 
+* g11 - carolinavdcruz, crcosta04, BrunoFerreira00
 * g12 - 
 ---
