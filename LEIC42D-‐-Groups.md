@@ -8,7 +8,7 @@ Example:
 * g04 - 
 * g05 - Tomass-Santoss, Diogo-C4sta,
 * g06 - 
-* g07 - 
+* g07 - Pedro47264
 * g08 - 
 * g09 - 
 * g10 - 
