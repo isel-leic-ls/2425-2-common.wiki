@@ -11,7 +11,7 @@ Example:
 * g07 - SkeletonLordZ, N9xyy, elfranciscoprieto
 * g08 - DPBarreiros, OtterTho
 * g09 - 
-* g10 - 
+* g10 - martingrosek, poetovio
 * g11 - 
 * g12 - 
 ---
