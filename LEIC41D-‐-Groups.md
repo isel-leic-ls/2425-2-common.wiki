@@ -13,5 +13,5 @@ Example:
 * g09 - PedroQuintelaRaposo, AnaAlves03
 * g10 - martingrosek, poetovio
 * g11 - carolinavdcruz, crcosta04, BrunoFerreira00
-* g12 - 
+* g12 - skoomer01, nuradin29
 ---
