@@ -11,7 +11,7 @@ Example:
 * g07 - Pedro47264, GuilhermeEstevesuni
 * g08 - 
 * g09 - 
-* g10 - 
+* g10 - RicardoGomes07
 * g11 - 
 * g12 - 
 ---
