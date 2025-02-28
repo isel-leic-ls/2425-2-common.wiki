@@ -3,7 +3,7 @@ Example:
 
 * g00 - identifier1, identifier2, identifier3
 * g01 - lhbccf, micaela-fm
-* g02 - 
+* g02 - julobato, NilzaRamos, ilianosantos
 * g03 - sqirum, 47187, 35164
 * g04 - 
 * g05 - 
