@@ -8,7 +8,7 @@ Example:
 * g04 - 
 * g05 - 
 * g06 - 
-* g07 - 
+* g07 - ThierrySimoes, Nashment, Oliveira1360
 * g08 - 
 * g09 - 
 * g10 - 
