@@ -10,7 +10,7 @@ Example:
 * g06 - 
 * g07 - Pedro47264, GuilhermeEstevesuni
 * g08 - 
-* g09 - 
+* g09 - AndreBrito1298, dagohuvid
 * g10 - RicardoGomes07, PauloCarvalho13, LeonelCorreia
 * g11 - 
 * g12 - 
