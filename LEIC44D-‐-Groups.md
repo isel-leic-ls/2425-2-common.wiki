@@ -11,7 +11,7 @@ Example:
 * g07 - ThierrySimoes, Nashment, Oliveira1360
 * g08 - 
 * g09 - 
-* g10 -
+* g10 - CharnecaFungus, rafaelb-p
 * g11 - 
 * g12 - 
 ---
