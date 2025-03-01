@@ -5,7 +5,7 @@ Example:
 * g01 - lhbccf, micaela-fm, DinisLopes
 * g02 - julobato, NilzaRamos, ilianosantos
 * g03 - sqirum, 47187, 35164
-* g04 - ytaccc
+* g04 - ytaccc, jviana103
 * g05 - 
 * g06 - 
 * g07 - 48053, 50244, 50294
