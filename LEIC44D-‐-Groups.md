@@ -11,7 +11,7 @@ Example:
 * g07 - ThierrySimoes, Nashment, Oliveira1360
 * g08 - 
 * g09 - 
-* g10 - TSCondeco, Dhruvama, HugopLeal
+* g10 -
 * g11 - 
 * g12 - 
 ---
