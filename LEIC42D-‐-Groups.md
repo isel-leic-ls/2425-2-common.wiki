@@ -7,7 +7,7 @@ Example:
 * g03 - TomasPereira05, Rotchezz
 * g04 - 
 * g05 - Tomass-Santoss, Diogo-C4sta, vascogarcia2611
-* g06 - 
+* g06 - maria-da-luz, mariana-moraess
 * g07 - Pedro47264, GuilhermeEstevesuni, R-Fig-Con
 * g08 - CoolfoxgamerXD, 52079
 * g09 - AndreBrito1298, dagohuvid
