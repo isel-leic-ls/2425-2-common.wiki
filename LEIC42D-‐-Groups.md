@@ -9,7 +9,7 @@ Example:
 * g05 - Tomass-Santoss, Diogo-C4sta, vascogarcia2611
 * g06 - 
 * g07 - Pedro47264, GuilhermeEstevesuni, R-Fig-Con
-* g08 - CoolfoxgamerXD
+* g08 - CoolfoxgamerXD, 52079
 * g09 - AndreBrito1298, dagohuvid
 * g10 - RicardoGomes07, PauloCarvalho13, LeonelCorreia
 * g11 - 
