@@ -5,7 +5,7 @@ Example:
 * g01 - jacaoo, AfonsoSantos44, LukaRoca
 * g02 - goncalompontes, JoaoSilvaIT, rodrigombmeneses17
 * g03 - 
-* g04 - 
+* g04 - Eduubez, Rafa1HSR
 * g05 - 
 * g06 - 
 * g07 - 
