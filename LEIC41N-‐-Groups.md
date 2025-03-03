@@ -12,6 +12,6 @@ Example:
 * g08 - rodrigodorey , AndreVaz51585
 * g09 - DiogoTeixeira3, tiagobgomees
 * g10 - DiogoSantos3, MiguelMPinto
-* g11 - 
+* g11 - mindfoo, bruno-pinto-git
 * g12 - 
 ---
