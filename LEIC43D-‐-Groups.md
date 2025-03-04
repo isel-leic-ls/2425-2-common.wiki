@@ -7,7 +7,7 @@ Example:
 * g03 - 
 * g04 - Eduubez, Rafa1HSR
 * g05 - 
-* g06 - 
+* g06 - DenisOrlovv, ricardofernandes2104, TomasMartins50635
 * g07 - TNeiva04, Cunha811, nerostig
 * g08 - 
 * g09 - 
