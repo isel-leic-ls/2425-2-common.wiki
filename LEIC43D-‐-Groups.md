@@ -8,7 +8,7 @@ Example:
 * g04 - Eduubez, Rafa1HSR
 * g05 - 
 * g06 - 
-* g07 - 
+* g07 - TNeiva04, Cunha811, nerostig
 * g08 - 
 * g09 - 
 * g10 - TSCondeco, Dhruvama, HugopLeal
