@@ -9,7 +9,7 @@ Example:
 * g05 - 
 * g06 - 
 * g07 - ThierrySimoes, Nashment, Oliveira1360
-* g08 - AfonsoLeote04, 
+* g08 - 
 * g09 - 
 * g10 - CharnecaFungus, rafaelb-p
 * g11 - 
