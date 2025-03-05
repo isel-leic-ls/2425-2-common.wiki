@@ -8,7 +8,7 @@ Example:
 * g04 - ytaccc, jviana103, RodrigoSantos2003
 * g05 - dgc-43540
 * g06 - 
-* g07 - 48053, 50244, 50294
+* g07 - axelx70, 50244, 50294
 * g08 - rodrigodorey , AndreVaz51585
 * g09 - DiogoTeixeira3, tiagobgomees
 * g10 - DiogoSantos3, MiguelMPinto
