@@ -10,7 +10,7 @@ Example:
 * g06 - DenisOrlovv, ricardofernandes2104, TomasMartins50635
 * g07 - TNeiva04, Cunha811, nerostig
 * g08 - AfonsoLeote04, 47279FranciscoSabino
-* g09 - 
+* g09 - Tomsloms, Rodrigo-fmd, Andre-fps
 * g10 - TSCondeco, Dhruvama, HugopLeal
 * g11 - 
 * g12 - 
