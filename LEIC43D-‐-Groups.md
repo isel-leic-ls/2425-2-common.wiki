@@ -4,8 +4,8 @@ Example:
 * g00 - identifier1, identifier2, identifier3
 * g01 - jacaoo, AfonsoSantos44, LukaRoca
 * g02 - goncalompontes, JoaoSilvaIT, rodrigombmeneses17
-* g03 - ritinha333
-* g04 - Eduubez, Rafa1HSR
+* g03 - 
+* g04 - Eduubez, Rafa1HSR, ritinha333
 * g05 - sofiacdneves, Rafaellix, sarairicardo
 * g06 - DenisOrlovv, ricardofernandes2104, TomasMartins50635
 * g07 - TNeiva04, Cunha811, nerostig
