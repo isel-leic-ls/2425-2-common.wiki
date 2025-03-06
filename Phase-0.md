@@ -5,6 +5,7 @@ Perform the following operations **only once** for each group:
 1. Pull the contents from the `common` repo - `git pull common main`.
 1. If and only if error of "unrelated histories" do:
    > git config pull.rebase false
+
    > git pull common main --allow-unrelated-histories
 1. Remove the current content of `README.md` and add the number and name of each group member (use the markdown format).
 1. Create a commit containing those changes.
