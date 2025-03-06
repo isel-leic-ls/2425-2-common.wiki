@@ -4,10 +4,8 @@ Perform the following operations **only once** for each group:
 1. Add a remote pointing to the `common` repo - `git remote add common https://github.com/isel-leic-ls/2425-2-common.git`.
 1. Pull the contents from the `common` repo - `git pull common main`.
 1. If and only if error of "unrelated histories" do:
-> git config pull.rebase false
-
-> git pull common main --allow-unrelated-histories
-
+   > git config pull.rebase false
+   > git pull common main --allow-unrelated-histories
 1. Remove the current content of `README.md` and add the number and name of each group member (use the markdown format).
 1. Create a commit containing those changes.
 1. Push the commits to the group's repository - `git push origin main`.
