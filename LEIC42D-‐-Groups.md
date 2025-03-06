@@ -5,7 +5,7 @@ Example:
 * g01 - s8nm4m, Nunolin, Exasploit
 * g02 - RodrigoVitorino, gfdcarvalho, danielffcarvalho
 * g03 - TomasPereira05, Rotchezz, umeramaktar
-* g04 - XandeTavares, PedroS 
+* g04 - XandeTavares, PedroS, rafaelflromao 
 * g05 - Tomass-Santoss, Diogo-C4sta, vascogarcia2611
 * g06 - maria-da-luz, mariana-moraess, Tomas-ns
 * g07 - Pedro47264, GuilhermeEstevesuni, R-Fig-Con
