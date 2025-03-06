@@ -3,7 +3,7 @@ Perform the following operations **only once** for each group:
 1. Clone the group's repository - `git clone <group-repo-url>`.
 1. Add a remote pointing to the `common` repo - `git remote add common https://github.com/isel-leic-ls/2425-2-common.git`.
 1. Pull the contents from the `common` repo - `git pull common main`.
-1. If error of unrelated story:
+1. If and only if error of "unrelated histories" do:
 > git config pull.rebase false
 
 > git pull common main --allow-unrelated-histories
