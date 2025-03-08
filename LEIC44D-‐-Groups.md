@@ -5,7 +5,7 @@ Example:
 * g01 - sotam86, TiagoPraia, MaheuTaroo
 * g02 - 
 * g03 - apaqtime4, kikobangarang, LourencoTeles8
-* g04 - 
+* g04 - bernardo-lopo, antonio-paulino
 * g05 - MAlves4018,MarsGomes
 * g06 - 
 * g07 - ThierrySimoes, Nashment, Oliveira1360
