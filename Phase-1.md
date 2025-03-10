@@ -154,7 +154,7 @@ During the development of this phase other files can (and should) be created, in
 ## Delivery date
 
 
-The project must be delivered until  (end of week 5), via the creation of a 0.1.0 tag on the GitHub repository.
+The project must be delivered until 29 March (end of week 6), via the creation of a 0.1.0 tag on the GitHub repository.
 
 
 
