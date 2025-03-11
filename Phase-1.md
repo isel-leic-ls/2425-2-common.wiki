@@ -45,7 +45,6 @@ Development of the backend service. The service must expose an HTTP API to front
 
 * Create a club, given the following parameters:
   * `name` - the club name
-  * `uid` - owner identifier
   
   Returns the club identifier (cid).
 
