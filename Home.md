@@ -10,7 +10,7 @@ LEIC41N : [here]()
 
 Daniel Session : 10:00 - 11:00 Monday [here](https://us04web.zoom.us/j/75004737397?pwd=RC8YECGlyvMbHnl0VjOIumytX7lbxs.1)
 
-Mário Session : xx:xx - xx:xx Tuesday [here]()
+Mário Session : 09:00 - 10:00 Tuesday [here](https://us04web.zoom.us/j/2344460500?pwd=wX85ymjA9KSNvfwAhtxdpSMbac5ETD.1)
 
 ---
 
