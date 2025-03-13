@@ -2,7 +2,7 @@
 
 LEIC41D and LEIC43D : [here](https://videoconf-colibri.zoom.us/j/99920175382?pwd=5DHNtpbu9F90aaDqIdl2kkavhhR1cU.1)
 
-LEIC42D : [here]()
+LEIC42D : [here](https://videoconf-colibri.zoom.us/j/91233100843?pwd=PAA7QhubYL0JdoAgsDIEzSpD0UeRdQ.1)
 
 LEIC44D : [here]()
 
