@@ -15,6 +15,6 @@ Example:
 * g11 - carolinavdcruz, crcosta04, BrunoFerreira00
 * g12 - skoomer01, nuradin29
 * g13 - yusufgoksu, merutto
-* g14 - 
+* g14 - RubenLimaDuarte, pedrowlv
 * g15 - 
 ---
