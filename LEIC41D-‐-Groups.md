@@ -5,7 +5,7 @@ Example:
 * g01 - GuilhermeA50467, FranciscoTavaress, nunesandre13 
 * g02 - diogosantosss, zYzzcAshh, Fireball1824
 * g03 - RadeshGovind, pedroogomes05,MartimMonteiro 
-* g04 - NsuRGE, xicoooooo, RodrigoFilipe
+* g04 - NsuRGE, xiicoo, RodrigoFilipe
 * g05 - D1N1S4N3, danielmonteiro125, KoroandShiro
 * g06 - Monster147, Yato2206, AJesus1227
 * g07 - SkeletonLordZ, N9xyy, elfranciscoprieto
