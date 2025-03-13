@@ -10,7 +10,7 @@ Example:
 * g06 - maria-da-luz, mariana-moraess, Tomas-ns
 * g07 - Pedro47264, GuilhermeEstevesuni, R-Fig-Con
 * g08 - CoolfoxgamerXD, 52079, GustavoBuenoAntunes
-* g09 - AndreBrito1298, dagohuvid
+* g09 - AndreBrito1298, dagohuvid, gongas123lol
 * g10 - RicardoGomes07, PauloCarvalho13, LeonelCorreia
 * g11 - constancacastro, mouzinh0
 * g12 - 
