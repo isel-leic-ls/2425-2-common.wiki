@@ -16,5 +16,5 @@ Example:
 * g12 - skoomer01, nuradin29
 * g13 - yusufgoksu, merutto
 * g14 - RubenLimaDuarte, pedrowlv
-* g15 - 0suster, FilipLesjak, PolnerFilip
+* g15 - sustertine, FilipLesjak, PolnerFilip
 ---
