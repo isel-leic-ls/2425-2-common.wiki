@@ -80,7 +80,7 @@ Development of the backend service. The service must expose an HTTP API to front
 * Get a list with the rentals, given the following parameters:
   * `cid` - club identifier
   * `crid` - court identifier 
-  * `date` - date
+  * `date` - date (Optional)
 
 * Get a list with the rentals of a user
 
