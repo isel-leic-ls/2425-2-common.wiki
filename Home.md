@@ -6,7 +6,7 @@ LEIC42D : [here](https://videoconf-colibri.zoom.us/j/91233100843?pwd=PAA7QhubYL0
 
 LEIC44D : [here]()
 
-LEIC41N : [here]()
+LEIC41N : [here](https://videoconf-colibri.zoom.us/j/92461337661?pwd=jH1YVayYOW9Qtpl48mJ54yyCbVyA7U.1)
 
 Daniel Session : 10:00 - 11:00 Monday [here](https://us04web.zoom.us/j/75004737397?pwd=RC8YECGlyvMbHnl0VjOIumytX7lbxs.1)
 
