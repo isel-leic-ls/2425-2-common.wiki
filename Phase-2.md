@@ -13,7 +13,7 @@ This document describes the requirements for the second phase of the Software La
 
 * Update a rental
   * `date` - rental date
-  * `interval` - hours interval 
+  * `duration` - rental duration
 
 ### Single Page Application
 
