@@ -46,4 +46,4 @@ There isn't any template for phase 2.
 
 ## Delivery date ##
 
-The phase 2 must be delivered until the end of week 8 (April 14), through the creation of the 0.2.0 tag on the group´s GitHub repository.
+The phase 2 must be delivered until the end of week 9 (), through the creation of the 0.2.0 tag on the group´s GitHub repository.
