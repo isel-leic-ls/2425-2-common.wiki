@@ -13,5 +13,6 @@ Example:
 * g09 - Tomsloms, Rodrigo-fmd, Andre-fps
 * g10 - TSCondeco, Dhruvama, HugopLeal
 * g11 - AntonioCoelho01, sancheslfl
-* g12 - 
+* g12 - ThierrySimoes, Nashment, Oliveira1360
+
 ---
