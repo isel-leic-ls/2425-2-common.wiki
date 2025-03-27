@@ -29,9 +29,9 @@ Note that the routes in `file pt.isel.ls.http.HttpServer.kt` have been updated.
 
 Create HTML views that contain links to ensure the navigability defined in the following graph, changes to the graph should be discuss with the teacher:
 
-![Link graph](https://docs.google.com/drawings/d/e/2PACX-1vRGQ2ITWmXGZGYG3EfxUyrBJ-V6j772kiTxhit1n6wFv0kVrULA01GFig8ne_4nRPhcB43tcrSbk-qI/pub?w=1578&h=684)
+![Link graph](images/phase2.png)
 
-(Click [here](https://docs.google.com/drawings/d/e/2PACX-1vRGQ2ITWmXGZGYG3EfxUyrBJ-V6j772kiTxhit1n6wFv0kVrULA01GFig8ne_4nRPhcB43tcrSbk-qI/pub?w=2368&h=1025) for a bigger picture)
+(Click [here](images/phase2.png) for a bigger picture)
 
 
 ## Report ##
