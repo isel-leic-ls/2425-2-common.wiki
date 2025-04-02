@@ -33,6 +33,8 @@ Mário Session : 09:00 - 10:00 Tuesday [here](https://us04web.zoom.us/j/23444605
 
 [Phase 1](phase-1)
 
+[Phase 2](phase-2)
+
 ---
 
 
