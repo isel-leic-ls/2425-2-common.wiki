@@ -27,9 +27,10 @@ Note that the routes in `file pt.isel.ls.http.HttpServer.kt` have been updated.
 
 Create HTML views that contain links to ensure the navigability defined in the following graph, changes to the graph should be discuss with the teacher:
 
-![Link graph](images/phase2.png)
+![Link graph](images/phase2_navi.png)
+All views must have a link to Home
 
-(Click [here](images/phase2.png) for a bigger picture)
+(Click [here](images/phase2_navi.png) for a bigger picture)
 
 
 ## Report ##
