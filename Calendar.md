@@ -21,7 +21,7 @@ Weeks are considered to start on Monday and to end on Saturdays.
 | 6 | 24/3 .. 29/3 |   ..1 ] |                            | Delivery 1  |
 | 7 | 31/3 .. 5/4 | [ 2 ..  | *SPA* ; *DOM*     |             |
 | 8 | 7/4 .. 12/4   | .. 2 .. |                            | Remote      |
-| 9 | 14/4 .. 19/4  |  .. 2 ] |                            | Delivery 2  |
+| 9 | 14/4 .. 26/4  |  .. 2 ] |                            | Delivery 2  |
 | 10 | 28/4 .. 3/5 | Demo 2  |                            | Demonstrations |
 | 11 | 5/5 .. 10/5| [ 3 ..  |Forms ; Events               | Evaluations |
 | 12 | 12/5 .. 17/5 | .. 3 .. |                            | Remote      |
