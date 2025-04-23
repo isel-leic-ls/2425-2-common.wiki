@@ -27,3 +27,5 @@ must complete the following steps:
    14. Try to show the details of the previous rental
 7. Launch the browser
 8. Go to the application root and follow all edges of the navigation graph
+
+**Note** - In order to optimize time during the presentation, it is recommended to prepare a file containing all the necessary HTTP requests for point 6, or alternatively, a Postman collection.
