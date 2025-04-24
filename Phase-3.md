@@ -33,4 +33,4 @@ Remember the goal is to have a single report, updated through all the project ph
 
 ## Delivery date ##
 
-The phase 3 must be delivered until the end of week 12 (May 12), through the creation of the 0.3.0 tag on the group´s GitHub repository.
+The phase 3 must be delivered until the end of week 12 , through the creation of the 0.3.0 tag on the group´s GitHub repository.
