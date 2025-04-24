@@ -8,7 +8,7 @@ This document describes the requirements for the third phase of the Software Lab
 
 ### Additional Operations ###
 
-* Add an operation to search clubs by name. It should support partial names (e.g PadelLisb or SuperPa)
+* Add an operation to search clubs by name. It should support partial names (e.g., PadelLisb or SuperPa)
 
 ### Single Page Application
 
