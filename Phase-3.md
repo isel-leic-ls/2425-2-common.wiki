@@ -16,9 +16,9 @@ When using the web application, in no situation the (human) user will have to kn
 
 **Views**
 
-* Create a new view to search clubs by name.
+* Update the Home view to have the option to search clubs by name. 
 * Create a new view to show the available hours in a court in a specific date.
-* Update Court details view to search rentals by date.
+* Update Court details view to have the option to search rentals by date.
 * Add the necessary views to create a club, a court and a rental. Also add support for delete and update of a given rental.
 
 ### Refactoring code
