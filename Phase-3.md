@@ -1,4 +1,4 @@
-## DRAFT Phase 3
+##Phase 3
 
 ## Introduction ##
 
