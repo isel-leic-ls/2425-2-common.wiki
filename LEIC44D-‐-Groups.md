@@ -8,7 +8,7 @@ Example:
 * g04 - bernardo-lopo, antonio-paulino
 * g05 - MAlves4018,MarsGomes
 * g06 - 
-* g07 - ThierrySimoes, Nashment, Oliveira1360
+* g07 - ~~ThierrySimoes, Nashment, Oliveira1360~~
 * g08 - 
 * g09 - 
 * g10 - CharnecaFungus, rafaelb-p
