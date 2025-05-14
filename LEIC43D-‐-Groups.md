@@ -9,10 +9,11 @@ Example:
 * g05 - sofiacdneves, Rafaellix, sarairicardo
 * g06 - DenisOrlovv, ricardofernandes2104, TomasMartins50635
 * g07 - TNeiva04, Cunha811, nerostig
-* g08 - AfonsoLeote04, 47279FranciscoSabino,Hugo-Camposana
+* g08 - AfonsoLeote04, 47279FranciscoSabino
 * g09 - Tomsloms, Rodrigo-fmd, Andre-fps
 * g10 - TSCondeco, Dhruvama, HugopLeal
 * g11 - AntonioCoelho01, sancheslfl
 * g12 - ThierrySimoes, Nashment, Oliveira1360
+* g13 - Hugo-Camposana
 
 ---
