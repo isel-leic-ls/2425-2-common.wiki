@@ -21,7 +21,7 @@ When using the web application, in no situation the (human) user will have to kn
 * Update Court details view to have an option to search rentals by date.
 * Add the necessary views to create a club, a court and a rental. Also add support for delete and update of a given rental.
 
-**Note:** [Example using HTML form](https://github.com/isel-leic-ls/2425-2-common/blob/main/src/main/kotlin/pt/isel/ls/http/HTTPServer.kt)
+**Note:** [Example using HTML form](https://github.com/isel-leic-ls/2425-2-common/blob/main/static-content/sparouter/handlers.js)
 
 ### Refactoring code
 
