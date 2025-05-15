@@ -21,6 +21,8 @@ When using the web application, in no situation the (human) user will have to kn
 * Update Court details view to have an option to search rentals by date.
 * Add the necessary views to create a club, a court and a rental. Also add support for delete and update of a given rental.
 
+**Note:** [Example using HTML form](https://github.com/isel-leic-ls/2425-2-common/blob/main/src/main/kotlin/pt/isel/ls/http/HTTPServer.kt)
+
 ### Refactoring code
 
 This phase should be also used to critically review all code baseline, and start refactoring to improve code quality. 
