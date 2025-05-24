@@ -27,5 +27,5 @@ Weeks are considered to start on Monday and to end on Saturdays.
 | 12 | 12/5 .. 17/5 | .. 3 .. |                            | Remote      |
 | 13 | 19/5 .. 24/5 |  .. 3 ] |                            | Delivery 3  |
 | 14 | 26/5 .. 31/5| [ 4 ..  | Hosting with *Render*      |             |
-| 15 | 2/6 .. 7/5| .. 4 .. |                            | Delivery 4     |
+| 15 | 2/6 .. 7/6| .. 4 .. |                            | Delivery 4     |
 
