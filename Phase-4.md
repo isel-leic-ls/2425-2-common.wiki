@@ -9,12 +9,12 @@ This document describes the requirements for the fourth and final phase of the S
 ### Additional Operations ###
  
 * Update the create user operation, to receive a password.
-* Create a new operation that receives the player name and password, and returns the player token and id
+* Create a new operation that receives the user name and password, and returns the user token and id
 
 ### Single Page Application
 
-* Produce views to create a new player (Sign Up) and to obtain the player's token (Login). 
-* The received token should be stored until the player closes the browser window/tab or explicitly executes logout. 
+* Produce views to create a new user (Sign Up) and to obtain the user's token (Login). 
+* The received token should be stored until the user closes the browser window/tab or explicitly executes logout. 
 
 ### Hosting on Render
 
