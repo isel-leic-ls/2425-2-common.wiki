@@ -8,7 +8,7 @@ This document describes the requirements for the fourth and final phase of the S
 
 ### Additional Operations ###
  
-* Update the create player operation, to receive a password.
+* Update the create user operation, to receive a password.
 * Create a new operation that receives the player name and password, and returns the player token and id
 
 ### Single Page Application
