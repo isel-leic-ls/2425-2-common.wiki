@@ -22,6 +22,12 @@
 
 <hr>
 
+* Dia ww | 19:00-20:00 | Grupo: 
+* Dia ww | 20:00-21:00 | Grupo: 
+* Dia ww | 21:00-22:00 | Grupo: 
+
+<hr>
+
 # Grupos de trabalho
 
 Edit an entry with the GitHub identifiers for your group, separated by commas.
