@@ -1,5 +1,30 @@
+# Marcação da discussão do trabalho
+
+* A discussão é presencial
+* Será realizada na sala do laboratório
+* A discussão é com todos os elementos do Grupo em simultâneo
+<hr>
+
+* Dia xx | 19:00-20:00 | Grupo: 
+* Dia xx | 20:00-21:00 | Grupo: 
+* Dia xx | 21:00-22:00 | Grupo: 
+<hr>
+
+* Dia yy | 19:00-20:00 | Grupo: 
+* Dia yy | 20:00-21:00 | Grupo: 
+* Dia yy | 21:00-22:00 | Grupo: 
+
+<hr>
+
+* Dia zz | 19:00-20:00 | Grupo: 
+* Dia zz | 20:00-21:00 | Grupo: 
+* Dia zz | 21:00-22:00 | Grupo: 
+
+<hr>
+
+# Grupos de trabalho
+
 Edit an entry with the GitHub identifiers for your group, separated by commas.
-Example: 
 
 * g00 - identifier1, identifier2, identifier3
 * g01 - lhbccf, micaela-fm, DinisLopes
