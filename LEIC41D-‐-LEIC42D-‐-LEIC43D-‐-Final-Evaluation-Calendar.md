@@ -30,6 +30,9 @@
 ## Week 7 of July
 
 ### 2024/07/7 - To be defined
+
+* To be defined - Grupo 8 - LEIC43D
+
 ### 2024/07/11 - To be define
 
 ## Week 14 of July
