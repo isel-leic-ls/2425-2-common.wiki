@@ -22,10 +22,10 @@
 
 ### 2025/06/27 (Erasmus students) 
 
-* 9:00-10:00 - Grupo 10 - LEIC43D
-* 10:00-11:00 - Grupo 12 - LEIC43D
-* 11:00-12:00 - Grupo 13 - LEIC43D
-* 13:00-14:00 - Grupo 15 - LEIC43D
+* 9:00-10:00 - Grupo 10 - LEIC41D
+* 10:00-11:00 - Grupo 12 - LEIC41D
+* 11:00-12:00 - Grupo 13 - LEIC41D
+* 13:00-14:00 - Grupo 15 - LEIC41D
 
 ## Week 7 of July
 
