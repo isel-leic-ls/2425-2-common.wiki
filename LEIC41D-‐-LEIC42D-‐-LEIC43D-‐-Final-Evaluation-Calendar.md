@@ -32,7 +32,7 @@
 ### 2024/07/7 - To be defined
 
 * To be defined - Grupo 8 - LEIC43D
-* 12:00 13:00 - Grupo 5 - LEIC42D
+* 12:00-13:00 - Grupo 5 - LEIC42D
 
 ### 2024/07/11 - To be define
 
