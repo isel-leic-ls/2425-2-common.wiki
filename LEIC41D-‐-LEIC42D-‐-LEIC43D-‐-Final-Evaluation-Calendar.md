@@ -14,7 +14,7 @@
 ### 2025/06/26 
 
 * 10:00-11:00 - Grupo 2 - LEIC42D
-* 11:00-12:00 - Grupo 2 - LEIC43D
+* 11:00-12:00 - Grupo 3 - LEIC43D
 * 12:00-13:00 - Grupo 3 - LEIC42D
 * 14:00-15:00 - Grupo 2 - LEIC43D
 * 15:00-16:00 - Grupo 4 - LEIC42D
