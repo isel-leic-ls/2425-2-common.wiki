@@ -20,9 +20,9 @@
 <hr>
 
 * Dia 04 Julho | 15:00-16:00 | Grupo: 10 (Miguel, Diogo)
-* Dia 04 Julho | 16:00-17:00 | Grupo: 11 (Bruno, Daniel, Ana)
+* Dia 04 Julho | 16:00-17:00 | Grupo: Reserva
 * Dia 04 Julho | 17:00-18:00 | Pausa
-* Dia 04 Julho | 18:00-19:00 | Grupo: Reserva
+* Dia 04 Julho | 18:00-19:00 | Grupo: 11 (Bruno, Daniel, Ana)
 * Dia 04 Julho | 19:00-20:00 | Grupo: Reserva
 * Dia 04 Julho | 20:00-21:00 | Grupo: Reserva
 
