@@ -20,20 +20,12 @@
 
 <hr>
 
-<hr>
 * Dia 04 Julho | 15:00-16:00 | Grupo: 
 * Dia 04 Julho | 16:00-17:00 | Grupo: 
 * Dia 04 Julho | 17:00-18:00 | Break
 * Dia 04 Julho | 18:00-19:00 | Grupo: 
 * Dia 04 Julho | 19:00-20:00 | Grupo: 
 * Dia 04 Julho | 20:00-21:00 | Grupo: 
-
-
-<hr>
-
-* Dia ww | 19:00-20:00 | Grupo: 
-* Dia ww | 20:00-21:00 | Grupo: 
-* Dia ww | 21:00-22:00 | Grupo: 
 
 <hr>
 
