@@ -30,7 +30,6 @@
 
 * Dia 08 Julho | 18:00-19:00 | Grupo: 06 (Diogo, Carolina, Renata)
 * Dia 08 Julho | 19:00-20:00 | Grupo: Livre
-* Dia 08 Julho | 20:00-21:00 | Grupo: Livre
 
 
 <hr>
