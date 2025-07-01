@@ -6,7 +6,7 @@
 <hr>
 
 * Dia 01 Julho | 18:00-19:00 | Grupo: 01 (Luis, Cassiano)
-* Dia 01 Julho | 19:00-20:00 | Grupo: 03 (Fernando, Paulo)
+* Dia 01 Julho | 19:00-20:00 | Grupo: 03 (Fernando, Paulo) -- Grupo Não compareceu. Contatar professor para remarcar.
 * Dia 01 Julho | 20:00-21:00 | Grupo: 04 (João, Dinis, Rodrigo)
 <hr>
 
