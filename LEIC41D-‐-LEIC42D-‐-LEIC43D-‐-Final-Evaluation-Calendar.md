@@ -69,9 +69,9 @@
 * 11:00-12:00 - LEIC43D-G12
 * 12:00-13:00 - LEIC41D-G14
 
+### 2024/07
 
 A definir - LEIC43D-G13
-
 A definir - LEIC43D-G08
 
 
