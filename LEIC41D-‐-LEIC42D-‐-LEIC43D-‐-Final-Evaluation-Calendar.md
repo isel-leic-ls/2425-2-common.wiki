@@ -65,14 +65,14 @@
 
 ### 2024/07/16
 
-
 * 10:00-11:00 - LEIC43D-G10
 * 11:00-12:00 - LEIC43D-G12
 * 12:00-13:00 - LEIC41D-G14
 
 
-* A definir - LEIC43D-G13
-* A definir - LEIC43D-G08
+A definir - LEIC43D-G13
+
+A definir - LEIC43D-G08
 
 
 
