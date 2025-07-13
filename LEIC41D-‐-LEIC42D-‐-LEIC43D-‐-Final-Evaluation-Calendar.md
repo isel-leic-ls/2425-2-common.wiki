@@ -71,8 +71,8 @@
 
 ### 2024/07
 
-A definir - LEIC43D-G13
-A definir - LEIC43D-G08
+* A definir - LEIC43D-G13
+* A definir - LEIC43D-G08
 
 
 
